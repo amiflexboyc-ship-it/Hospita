@@ -1,0 +1,24 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+body{
+        background : linear-gradient(to left,rgb(42, 41, 41), rgb(37, 36, 36), rgba(7, 6, 6, 0.489)) ;
+
+}
+.container{
+    padding: 20px;
+    color: #f6eeee81;
+}
+h3{
+    font-size: 2rem;
+    font-family: sans-serif;
+    font-weight: bolder;
+    
+}
+p{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: lighter;  
+    
+}

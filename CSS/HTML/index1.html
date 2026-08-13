@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+
+
+
+
+    
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            
+        </div>
+        <nav class="main-nav">
+            <button class="menu_btn" type="button" onclick="showSidebar()" aria-controls="sidebar" aria-expanded="false"
+                aria-label="Open menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="26" height="26"
+                    fill="rgba(255,255,255,1)">
+                    <path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z"></path>
+                </svg>
+            </button>
+
+            <ul class="desktop-menu">
+                <li><a href="../HTML/index1.html">HOME</a></li>
+                <li><a href="../HTML/about.html">ABOUT</a></li>
+                <li><a href="../HTML/service.html">SERVICE</a></li>
+                <li><a href="../HTML/ourteam.html">OUR TEAM</a></li>
+                <li><a href="">BRANCH</a></li>
+                <li><a href="../HTML/contact.html">CONTACT</a></li>
+            </ul>
+
+            <div class="sidebar" id="sidebar" aria-hidden="true">
+                <button class="closebar" type="button" onclick="hideSidebar()" aria-label="Close menu"><svg
+                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="28"
+                        fill="rgb(255,255,255)">
+                        <path
+                            d="M10.5859 12L2.79297 4.20706L4.20718 2.79285L12.0001 10.5857L19.793 2.79285L21.2072 4.20706L13.4143 12L21.2072 19.7928L19.793 21.2071L12.0001 13.4142L4.20718 21.2071L2.79297 19.7928L10.5859 12Z">
+                        </path>
+                    </svg></button>
+                <ul>
+                    <li><a href="../HTML/index1.html">HOME</a></li>
+                    <li><a href="../HTML/about.html">ABOUT</a></li>
+                    <li><a href="../HTML/service.html">SERVICE</a></li>
+                    <li><a href="../HTML/ourteam.html">OUR TEAM</a></li>
+                    <li><a href="">BRANCH</a></li>
+                    <li><a href="../HTML/contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+        <a class="book-btn" href="">BOOK APPOINTMENT</a>
+    </header>
+
+    <section>
+        <div class="container">
+            <h1>Welcome to Our Hospital</h1>
+            <p> We are committed to providing the highest quality healthcare services for you and your family.</p>
+
+            <div class="button-container">
+                <a href="/CSS/HTML/service.html" class="btn">Check Out Our Services</a>
+                <a href="" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="containerss">
+            <!-- <h3>CONTACT</h3> -->
+            <div class="contentss">
+                <h4>Get in Touch</h4>
+                <div class="called">
+                    <h4>Numbers</h4>
+                    <p> General Inquiries (+234) 708 872 7358</p>
+                    <p>General Inquiries (+234) 915 3897 252</p>
+                    <p>A/E Inquiries (+234) 703 424 6413</p>
+
+                </div>
+                <div class="over">
+                    <h4>Email</h4>
+                    <p>info@A/Ehealthcare.com</p>
+                    <p>frontdesk@A/Ehealthcare.com</p>
+                </div>
+                <div class="busine">
+                    <h4>Business Hours</h4>
+                    <p>Monday — Friday 24 hours</p>
+                    <p>Saturdays — 24 hours
+                    </p>
+                    <p>Sunday — 24 hours</p>
+                    <p>Public Holidays — 24 hours</p>
+
+                </div>
+            </div>
+            <div class="dawn-content">
+                <p>For Enquiries</p>
+                <p>Send Us a Message</p>
+                <form id="myForm" class="contact-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-full">
+                        <button type="submit" class="btn-submit">Submit</button>
+                    </div>
+                </form>
+
+                <p id="message"></p>
+
+            </div>
+        </div>
+        <div class="iframe">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.4104008663553!2d3.624233573587951!3d6.469584123790448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf979fee11457%3A0xa5d6185fb1770461!2sAptech%20Computer%20Education%20Ajah%20Centre!5e0!3m2!1sen!2sng!4v1784485948786!5m2!1sen!2sng"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+    </section>
+    <script src="../HTML/js/index1.js"></script>
+</body>
+
+</html>

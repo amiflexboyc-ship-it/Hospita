@@ -1,0 +1,427 @@
+```css
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   BODY
+======================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f7f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+
+/* ========================================
+   APPOINTMENT TITLE
+======================================== */
+
+.container > div:first-child {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.container > div:first-child h3 {
+    font-size: 40px;
+    color: #087f8c;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   BRANCH NAVIGATION
+======================================== */
+
+.container > div:nth-child(2) {
+    background-color: #087f8c;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+
+/* Branch list */
+
+.container > div:nth-child(2) ul {
+    list-style: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+/* Branch links */
+
+.container > div:nth-child(2) ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+
+/* Branch hover */
+
+.container > div:nth-child(2) ul li a:hover {
+    color: #c8ffff;
+}
+
+
+/* ========================================
+   APPOINTMENT CONTENT
+======================================== */
+
+.little {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Heading */
+
+.little > h3 {
+    text-align: center;
+    color: #087f8c;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+
+/* Paragraphs */
+
+.little > p {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+
+/* Note paragraph */
+
+.little > p:last-of-type {
+    color: #087f8c;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+ .form{
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   FIRST AND SECOND ROW
+======================================== */
+
+.scond-row {
+    /* display: flex; */
+    flex-direction: column;
+    width: 100%;
+}
+
+
+/* ========================================
+   LABEL
+======================================== */
+
+.first-row label,
+.scond-row label,
+form > div:last-child label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+
+/* ========================================
+   INPUT
+======================================== */
+
+.first-row input,
+.scond-row input {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-family: inherit;
+
+    outline: none;
+
+    margin-bottom: 20px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Input focus */
+
+.first-row input:focus,
+.scond-row input:focus {
+    border-color: #087f8c;
+
+    box-shadow:
+        0 0 5px rgba(8, 127, 140, 0.3);
+}
+
+
+/* ========================================
+   MESSAGE
+======================================== */
+
+form > div:last-child {
+    width: 100%;
+}
+
+
+/* Message label */
+
+form > div:last-child > div label {
+    display: block;
+    margin-bottom: 7px;
+}
+
+
+/* Textarea */
+
+textarea {
+    width: 100%;
+    min-height: 150px;
+
+    padding: 13px 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-family: inherit;
+
+    resize: vertical;
+    outline: none;
+
+    margin-bottom: 20px;
+
+    transition: 0.3s ease;
+}
+
+
+/* Textarea focus */
+
+textarea:focus {
+    border-color: #087f8c;
+
+    box-shadow:
+        0 0 5px rgba(8, 127, 140, 0.3);
+}
+
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #087f8c;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+/* Button hover */
+
+button:hover {
+    background-color: #065d67;
+}
+
+
+/* Button active */
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+
+    .container > div:first-child h3 {
+        font-size: 32px;
+    }
+
+
+    .little {
+        padding: 30px 25px;
+    }
+
+
+    .little > h3 {
+        font-size: 24px;
+    }
+
+
+    .little > p {
+        font-size: 15px;
+    }
+
+
+    .container > div:nth-child(2) ul {
+        gap: 15px;
+    }
+
+
+    .container > div:nth-child(2) ul li a {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+
+    /* Appointment title */
+
+    .container > div:first-child h3 {
+        font-size: 28px;
+    }
+
+
+    /* Branch navigation */
+
+    .container > div:nth-child(2) {
+        padding: 15px;
+    }
+
+
+    .container > div:nth-child(2) ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    .container > div:nth-child(2) ul li a {
+        font-size: 15px;
+    }
+
+
+    /* Appointment box */
+
+    .little {
+        padding: 25px 15px;
+    }
+
+
+    .little > h3 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+
+    .little > p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* Inputs */
+
+    .first-row input,
+    .scond-row input,
+    textarea {
+        font-size: 14px;
+        padding: 11px;
+    }
+
+
+    /* Labels */
+
+    .first-row label,
+    .scond-row label,
+    form > div:last-child label {
+        font-size: 14px;
+    }
+
+
+    /* Button */
+
+    button {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+}
+

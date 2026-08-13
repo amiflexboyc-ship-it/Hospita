@@ -1,0 +1,405 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+     background: linear-gradient(to left, rgb(83, 82, 82), rgba(81, 78, 78, 0.541), rgba(169, 169, 169, 0.779));
+    overflow: visible;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #333;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1rem;
+    font-family: georgia;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.65rem 1rem;
+    display: inline-block;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 0.3rem;
+    height: 2px;
+    background-color: #797671df;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+    transform: scaleX(1);
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #71706e;
+}
+
+.book-btn {
+    text-decoration: none;
+    color: #fff;
+    padding: 0.7rem 1rem;
+    border: 1px solid #8f8b8b;
+    border-radius: 20px 0 20px 0;
+    background-color: #333;
+    white-space: nowrap;
+}
+
+.book-btn:hover {
+    background-color: #575454;
+}
+
+button {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #8f8b8b;
+    border-radius: 20px 0 20px 0;
+    color: rgb(247, 244, 244);
+    font-family: monospace;
+    background-color: #333;
+}
+
+button a {
+    text-decoration: none;
+    color: gray;
+}
+
+button:hover {
+    background-color: #575454;
+    color: gray;
+}
+
+.our {
+   
+    font-family: Georgia, Times, serif;
+    color: #575656;
+    margin: 20px auto;
+    font-size: 1.5rem;
+    padding: 20px;
+    text-decoration-line: line-through;
+
+}
+
+.cut {
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.out {
+    line-height: 25px;
+    font-size: 1.1rem;
+    width: 50%;
+    margin: 20px auto;
+    letter-spacing: 1px;
+    background-color: gray;
+    text-align: center;
+    padding: 20px;
+    border-radius: 40px 0 40px 0;
+    color: #ddd;
+    font-family: sans-serif;
+
+}
+
+.out h4 {
+    margin-bottom: 8px;
+}
+
+.out p {
+
+    margin-bottom: 10px;
+}
+
+
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    border: 1px solid #ddd;
+    width: 70%;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+
+.box {
+    border: 1px solid #575656;
+    padding: 30px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.service {
+    background: grey;
+    color: #ddd;
+}
+
+.cms {
+    color: #575656;
+    font-family: Georgia, serif;
+    text-align: center;
+    font-weight: bold;
+
+
+}
+
+.mss {
+    max-width: 1200px;
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+    line-height: 1.5;
+}
+
+.mss h3 {
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.mss p {
+    color: #fff;
+    line-break: 20px;
+    font-weight: lighter;
+    font-family: serif;
+}
+
+.mss h3:hover {
+    color: rgba(67, 67, 67, 0.792);
+}
+
+.jolly {
+    line-height: 25px;
+    font-size: 1rem;
+    width: 50%;
+    margin: 20px auto;
+    letter-spacing: 1px;
+    background-color: gray;
+    text-align: center;
+    padding: 20px;
+    border-radius: 40px 0 40px 0;
+    color: #ddd;
+    font-family: sans-serif;
+}
+
+.jolly h5 {
+    margin-bottom: 0.7rem;
+}
+
+.jolly p {
+    margin-bottom: 1.2rem;
+
+}
+
+.btn {
+    margin-bottom: px;
+    padding: 15px 35px;
+    border-radius: 40px 0 40px 0;
+    font-size: 1rem;
+    transition: ease-out;
+    text-decoration: none;
+    color: #b5b1b1;
+    border: none;
+    font-family: Georgia;
+    background-color: rgb(107, 103, 103);
+
+}
+
+.btn:hover {
+    background-color: rgba(30, 30, 31, 0.881);
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    li a {
+        display: block;
+        padding: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    li a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .our {
+        font-size: 1.3rem;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .cut {
+        font-size: 1.3rem;
+        padding: 0 15px;
+    }
+
+    .out {
+        width: 85%;
+        font-size: 1rem;
+        padding: 20px;
+    }
+
+    .content {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    .mss {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .our {
+        font-size: 1.1rem;
+    }
+
+    .cut {
+        font-size: 1.1rem;
+    }
+
+    .out {
+        width: 95%;
+        font-size: 0.9rem;
+        padding: 15px;
+    }
+
+    .content {
+        width: 95%;
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        font-size: 16px;
+        padding: 15px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .cms {
+        font-size: 1.4rem;
+        padding: 0 10px;
+    }
+
+    .mss {
+        width: 100%;
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .mss h3 {
+        font-size: 1.2rem;
+    }
+
+    .mss p {
+        font-size: 0.95rem;
+    }
+
+    button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+}

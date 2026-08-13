@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gray;
+    overflow: scroll;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #333;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1rem;
+    font-family: georgia;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.65rem 1rem;
+    display: inline-block;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 0.3rem;
+    height: 2px;
+    background-color: #6f6f6e;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+    transform: scaleX(1);
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #585858;
+}
+
+.book-btn {
+    text-decoration: none;
+    color: #fff;
+    padding: 0.7rem 1rem;
+    border: 1px solid #8f8b8b;
+    border-radius: 20px 0 20px 0;
+    background-color: #333;
+    white-space: nowrap;
+}
+
+.book-btn:hover {
+    background-color: #575454;
+}
+
+button {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #8f8b8b;
+    border-radius: 20px 0 20px 0;
+    color: rgb(247, 244, 244);
+    font-family: monospace;
+    background-color: #333;
+}
+
+button a {
+    text-decoration: none;
+    color: gray;
+}
+
+button:hover {
+    background-color: #575454;
+    color: gray;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container {
+    margin: auto;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
+    width: 100%;
+}
+
+    
+
+
+
+
+
+ h2 {
+    text-align: center;
+    font-family: serif;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: rgb(233, 229, 229);
+
+}
+
+
+.content {
+    color: whitesmoke;
+    grid-template-columns: auto auto auto auto;
+    width: 50px;
+    display: grid;
+    gap: 10px;
+
+
+    
+    
+
+
+}
+
+.box {
+    /* align-items: center; */
+    line-height: 2;
+    text-align: center;
+    box-shadow: 0 0 0 1px rgb(165, 164, 164);
+    width: 200px;
+    height: 45vh;
+
+}
+
+
+.box img {
+    margin-top: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border: 1px solid rgb(225, 221, 221);
+}
+
+
+
+
+
+
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    li a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
